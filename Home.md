@@ -1,1 +1,1 @@
-![](https://giphy.com/gifs/othello-xUA7b9x69aRrdNtkg8)
+![othello_gif](![](https://giphy.com/gifs/othello-xUA7b9x69aRrdNtkg8))
